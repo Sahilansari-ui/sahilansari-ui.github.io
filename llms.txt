@@ -1,0 +1,12 @@
+# Reb ToolBox — Free Indian Student & Exam Utility Suite (2026–2027)
+> 100% free, zero-watermark, zero-login browser utilities built for Indian students, SSC/RRB/NEET/JEE/UPSC aspirants, and job seekers. All processing runs locally on the user's device with zero server storage.
+
+## Free Tools
+- [NotePress Pro](https://sahilansari-ui.github.io/notepress/): Convert dark blackboard coaching PDFs (PW, Allen, Unacademy) into white, crisp, low-cost printable A4 study books.
+- [Sarkari Photo Resizer](https://sahilansari-ui.github.io/sarkariphotoresizer/): Resize exam photos, signatures, and thumb impressions to exact KB and pixel limits (20KB, 50KB, SSC, UPSC, PAN, NEET, RRB 2027).
+- [RebResume](https://sahilansari-ui.github.io/resumebiodata/): Free zero-watermark Indian fresher resume builder (10th, 12th, ITI, Diploma, B.Tech) and personal marriage biodata PDF maker.
+- [RebTyping](https://sahilansari-ui.github.io/rebtyping/): Free SSC CGL/CHSL, RRB NTPC, and High Court typing test with Backspace Lock, live Net WPM, error %, plus Sarkari Form Age, Negative Marking, and CGPA calculators.
+
+## Official Community
+- Telegram Channel: https://t.me/rebtoolbox_in
+-
