@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+Allow: /notepress/
+Allow: /sarkariphotoresizer/
+Allow: /resumebiodata/
+Allow: /rebtyping/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://sahilansari-ui.github.io/sitemap.xml
+Sitemap: https://sahilansari-ui.github.io/notepress/sitemap.xml
+Sitemap: https://sahilansari-ui.github.io/sarkariphotoresizer/sitemap.xml
+Sitemap: https://sahilansari-ui.github.io/resumebiodata/sitemap.xml
+Sitemap: https://sahilansari-ui.github.io/rebtyping/sitemap.xml
