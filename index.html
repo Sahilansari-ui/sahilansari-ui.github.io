@@ -9,10 +9,15 @@
   <link rel="canonical" href="https://sahilansari-ui.github.io/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='118' fill='url(%23g)'/%3E%3Crect x='110' y='110' width='126' height='126' rx='30' fill='%23ffffff'/%3E%3Crect x='276' y='110' width='126' height='126' rx='30' fill='%23c7d2fe'/%3E%3Crect x='110' y='276' width='126' height='126' rx='30' fill='%2399f6e4'/%3E%3Crect x='276' y='276' width='126' height='126' rx='30' fill='%23fed7aa'/%3E%3C/svg%3E" />
 
-  <meta property="og:title" content="Reb ToolBox — 8 Free Everyday Web Apps" />
+  <meta property="og:title" content="Reb ToolBox — 8 Free Everyday Web Apps (2027)" />
   <meta property="og:description" content="8 simple, fast, no-login web apps for daily deliveries, shop rate cards, staff attendance, smart budget tracking, exam photos, resumes &amp; notes." />
   <meta property="og:url" content="https://sahilansari-ui.github.io/" />
   <meta property="og:type" content="website" />
+
+  <!-- Trending Pro Fonts: Plus Jakarta Sans + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -39,34 +44,39 @@
       --new-fg: #c2410c;
       --new-bd: #fdba74;
 
-      --code-bg: #18181b;
-      --code-line: #2e2e34;
-      --code-fg: #e4e4e7;
+      --warn-bg: #fffbeb;
+      --warn-fg: #b45309;
+      --warn-bd: #fde68a;
+
+      --code-bg: #0b0f1c;
+      --code-line: #1e293b;
+      --code-fg: #e2e8f0;
 
       --shadow-xs: 0 2px 6px rgba(24, 24, 27, 0.04);
-      --shadow-sm: 0 8px 24px rgba(24, 24, 27, 0.07);
-      --shadow-hover: 0 16px 36px rgba(24, 24, 27, 0.11);
+      --shadow-sm: 0 10px 26px rgba(24, 24, 27, 0.08);
+      --shadow-3d: 0 26px 54px rgba(24, 24, 27, 0.16), 0 8px 18px rgba(67, 56, 202, 0.10);
       --radius: 20px;
       --radius-sm: 12px;
-      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --display: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
     html[data-theme="dark"] {
-      --bg: #0f1014;
-      --dot: #23252d;
-      --surface: #171921;
-      --surface-2: #1f222d;
-      --line: #272b38;
-      --line-strong: #373c4f;
+      --bg: #0c0e14;
+      --dot: #202431;
+      --surface: #151822;
+      --surface-2: #1c202d;
+      --line: #262b3b;
+      --line-strong: #373f56;
       --text: #f4f4f5;
       --text-soft: #d4d4d8;
       --muted: #9ca3af;
 
       --brand: #818cf8;
       --brand-2: #2dd4bf;
-      --brand-soft: rgba(99, 102, 241, 0.14);
-      --brand-border: rgba(129, 140, 248, 0.34);
+      --brand-soft: rgba(99, 102, 241, 0.15);
+      --brand-border: rgba(129, 140, 248, 0.35);
 
       --ok: #34d399;
       --ok-soft: rgba(16, 185, 129, 0.14);
@@ -76,13 +86,17 @@
       --new-fg: #fdba74;
       --new-bd: rgba(251, 146, 60, 0.38);
 
-      --code-bg: #0b0c10;
-      --code-line: #252836;
-      --code-fg: #e4e4e7;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --warn-fg: #fcd34d;
+      --warn-bd: rgba(251, 191, 36, 0.32);
 
-      --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.35);
-      --shadow-sm: 0 10px 26px rgba(0, 0, 0, 0.42);
-      --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.56);
+      --code-bg: #070a13;
+      --code-line: #1e293b;
+      --code-fg: #e2e8f0;
+
+      --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.36);
+      --shadow-sm: 0 12px 28px rgba(0, 0, 0, 0.46);
+      --shadow-3d: 0 28px 60px rgba(0, 0, 0, 0.65), 0 0 28px rgba(99, 102, 241, 0.18);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
@@ -92,16 +106,17 @@
       font-family: var(--sans);
       background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 12% 4%, rgba(79, 70, 229, 0.08), transparent 34%),
-        radial-gradient(circle at 90% 8%, rgba(15, 118, 110, 0.08), transparent 34%),
+        radial-gradient(circle at 12% 4%, rgba(79, 70, 229, 0.09), transparent 34%),
+        radial-gradient(circle at 90% 8%, rgba(15, 118, 110, 0.09), transparent 34%),
         radial-gradient(var(--dot) 1px, transparent 1px);
       background-size: auto, auto, 24px 24px;
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.55;
       min-height: 100vh;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
 
+    h1, h2, h3, .brand-copy strong { font-family: var(--display); }
     a { color: inherit; text-decoration: none; }
     button, input, select { font-family: inherit; }
 
@@ -120,19 +135,38 @@
     .ico.sm { width: 15px; height: 15px; }
     .ico.lg { width: 22px; height: 22px; }
 
-    .wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+    .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+    /* ==================== KEYFRAMES ==================== */
+    @keyframes blinkCur {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.28; transform: scale(0.84); }
+    }
+    @keyframes laserRun {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(320%); }
+    }
+    @keyframes liveRing {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55); }
+      70% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
 
     /* ==================== HEADER ==================== */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 40;
+      z-index: 50;
       background: rgba(248, 246, 242, 0.88);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
-    html[data-theme="dark"] .topbar { background: rgba(15, 16, 20, 0.88); }
+    html[data-theme="dark"] .topbar { background: rgba(12, 14, 20, 0.88); }
 
     .topbar-inner {
       min-height: 64px;
@@ -151,14 +185,14 @@
       grid-template-columns: 1fr 1fr;
       gap: 3px;
       padding: 8px;
-      box-shadow: 0 6px 16px rgba(67, 56, 202, 0.25);
+      box-shadow: 0 6px 16px rgba(67, 56, 202, 0.28);
       flex-shrink: 0;
     }
     .brand-mark span { border-radius: 3px; background: #fff; display: block; }
     .brand-mark span:nth-child(2) { background: #c7d2fe; }
     .brand-mark span:nth-child(3) { background: #99f6e4; }
     .brand-mark span:nth-child(4) { background: #fed7aa; }
-    .brand-copy strong { display: block; font-size: 16.5px; font-weight: 900; letter-spacing: -0.35px; line-height: 1.08; }
+    .brand-copy strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.08; }
     .brand-copy small { display: block; font-size: 11px; color: var(--muted); font-weight: 600; }
 
     .top-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
@@ -182,7 +216,7 @@
       justify-content: center;
       gap: 6px;
       min-height: 40px;
-      padding: 8px 15px;
+      padding: 8px 16px;
       border-radius: var(--radius-sm);
       border: 1.5px solid var(--line-strong);
       background: var(--surface);
@@ -191,22 +225,22 @@
       font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
-      transition: all 0.16s ease;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
     }
-    .btn:hover { border-color: var(--brand); transform: translateY(-1px); }
+    .btn:hover { border-color: var(--brand); transform: translateY(-2px); box-shadow: var(--shadow-xs); }
     .btn:active { transform: translateY(0); }
     .btn-primary {
       background: linear-gradient(135deg, #4338ca, #0f766e);
       border-color: transparent;
       color: #ffffff;
-      box-shadow: 0 8px 20px rgba(67, 56, 202, 0.24);
+      box-shadow: 0 8px 20px rgba(67, 56, 202, 0.28);
     }
-    .btn-primary:hover { filter: brightness(1.06); }
-    .btn-sm { min-height: 34px; padding: 5px 11px; font-size: 12px; border-radius: 10px; }
+    .btn-primary:hover { filter: brightness(1.07); }
+    .btn-sm { min-height: 34px; padding: 5px 12px; font-size: 12px; border-radius: 10px; }
     .btn-icon { width: 36px; min-height: 36px; padding: 0; border-radius: 10px; }
 
     /* ==================== HERO ==================== */
-    .hero { padding: 32px 0 22px; }
+    .hero { padding: 34px 0 24px; }
     .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -216,29 +250,35 @@
     .live-pill {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 5px 12px;
+      gap: 8px;
+      padding: 5px 13px;
       border-radius: 999px;
       background: var(--ok-soft);
       border: 1px solid var(--ok-border);
       color: var(--ok);
       font-size: 11.8px;
-      font-weight: 800;
+      font-weight: 700;
       margin-bottom: 14px;
     }
     .pulse-dot {
-      width: 7px;
-      height: 7px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: #10b981;
-      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+      animation: liveRing 1.8s infinite;
     }
     .hero h1 {
-      font-size: clamp(29px, 5.2vw, 46px);
+      font-size: clamp(30px, 5.2vw, 48px);
       font-weight: 900;
-      letter-spacing: -1px;
-      line-height: 1.1;
+      letter-spacing: -1.1px;
+      line-height: 1.12;
       color: var(--text);
+    }
+    .hero-typed-line {
+      display: inline-flex;
+      align-items: center;
+      min-height: 1.18em;
+      flex-wrap: wrap;
     }
     .hero h1 span.grad {
       background: linear-gradient(120deg, #4338ca, #0f766e, #c2410c);
@@ -246,9 +286,20 @@
       background-clip: text;
       color: transparent;
     }
+    .hero-cursor {
+      display: inline-block;
+      width: 3.5px;
+      height: 0.92em;
+      margin-left: 4px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, #38bdf8, #4338ca);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+      animation: blinkCur 0.85s steps(1) infinite;
+      vertical-align: middle;
+    }
     .hero p.lead {
-      margin-top: 12px;
-      font-size: clamp(14.5px, 2.2vw, 16.5px);
+      margin-top: 13px;
+      font-size: clamp(14.5px, 2.2vw, 16px);
       color: var(--text-soft);
       max-width: 560px;
       font-weight: 500;
@@ -271,7 +322,7 @@
     .trust-item { display: inline-flex; align-items: center; gap: 5px; }
     .trust-item .ico { color: var(--ok); }
 
-    /* Hero Right: Friendly Spotlight + Tiny Tasteful Code Snippet */
+    /* Hero Right: Spotlight + Live Animated Cyber Code Terminal */
     .hero-showcase {
       background: var(--surface);
       border: 1.5px solid var(--line);
@@ -286,11 +337,11 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11.5px;
+      font-size: 11.2px;
       font-weight: 800;
       color: var(--muted);
       text-transform: uppercase;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.5px;
     }
     .mini-links { display: flex; flex-direction: column; gap: 7px; }
     .mini-app-row {
@@ -301,9 +352,13 @@
       border-radius: 13px;
       background: var(--surface-2);
       border: 1px solid var(--line);
-      transition: border-color 0.14s, transform 0.14s;
+      transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
     }
-    .mini-app-row:hover { border-color: var(--brand); transform: translateX(2px); }
+    .mini-app-row:hover {
+      border-color: var(--brand);
+      transform: translateX(3px) scale(1.015);
+      box-shadow: var(--shadow-xs);
+    }
     .mini-ico {
       width: 34px;
       height: 34px;
@@ -317,37 +372,91 @@
     .mini-app-row small { display: block; font-size: 11.2px; color: var(--muted); }
     .mini-arrow { margin-left: auto; color: var(--muted); flex-shrink: 0; }
 
-    /* Tasteful small code craft strip */
+    /* Animated Terminal Code Box */
     .code-strip {
+      position: relative;
       background: var(--code-bg);
-      border: 1px solid var(--code-line);
-      border-radius: 14px;
-      padding: 11px 13px;
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 15px;
+      padding: 12px 14px;
       color: var(--code-fg);
       font-family: var(--mono);
-      font-size: 11.6px;
-      line-height: 1.55;
-      overflow-x: auto;
+      font-size: 11.5px;
+      line-height: 1.62;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(2, 6, 23, 0.38), inset 0 0 24px rgba(56, 189, 248, 0.06);
+    }
+    .code-laser {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 42%;
+      height: 2.5px;
+      background: linear-gradient(90deg, transparent, #38bdf8, #c084fc, transparent);
+      animation: laserRun 3.2s linear infinite;
     }
     .code-dots {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 6px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 10px;
-      color: #a1a1aa;
+      margin-bottom: 8px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 10.2px;
+      color: #94a3b8;
     }
-    .code-dots .dots { display: flex; gap: 5px; }
-    .code-dots i { width: 8px; height: 8px; border-radius: 50%; display: block; }
-    .c-kw { color: #93c5fd; }
-    .c-fn { color: #fde68a; }
+    .code-dots .dots { display: flex; gap: 6px; align-items: center; }
+    .code-dots i {
+      width: 8.5px;
+      height: 8.5px;
+      border-radius: 50%;
+      display: block;
+      animation: ledPulse 1.6s ease-in-out infinite;
+    }
+    .code-dots i:nth-child(1) { background: #f87171; box-shadow: 0 0 8px #f87171; animation-delay: 0s; }
+    .code-dots i:nth-child(2) { background: #fbbf24; box-shadow: 0 0 8px #fbbf24; animation-delay: 0.35s; }
+    .code-dots i:nth-child(3) { background: #34d399; box-shadow: 0 0 8px #34d399; animation-delay: 0.7s; }
+
+    .code-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #6ee7b7;
+      font-weight: 700;
+      font-size: 9.8px;
+    }
+    .code-status b {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 8px #34d399;
+      animation: ledPulse 1.2s infinite;
+    }
+    .code-body {
+      min-height: 94px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .term-cursor {
+      display: inline-block;
+      width: 7px;
+      height: 13px;
+      background: #38bdf8;
+      box-shadow: 0 0 10px #38bdf8;
+      vertical-align: -2px;
+      margin-left: 2px;
+      border-radius: 1px;
+      animation: blinkCur 0.75s steps(1) infinite;
+    }
+    .c-kw { color: #7dd3fc; }
+    .c-key { color: #c4b5fd; }
     .c-str { color: #6ee7b7; }
     .c-num { color: #fdba74; }
+    .c-cm { color: #64748b; }
 
     /* ==================== SEARCH & FILTER BAR ==================== */
-    .tools-section { padding: 14px 0 30px; }
+    .tools-section { padding: 14px 0 32px; }
     .sec-head {
       display: flex;
       flex-wrap: wrap;
@@ -356,15 +465,15 @@
       gap: 12px;
       margin-bottom: 14px;
     }
-    .sec-head h2 { font-size: clamp(20px, 3vw, 25px); font-weight: 900; letter-spacing: -0.4px; }
-    .sec-head p { font-size: 13px; color: var(--muted); }
+    .sec-head h2 { font-size: clamp(21px, 3vw, 26px); font-weight: 900; letter-spacing: -0.5px; }
+    .sec-head p { font-size: 13.2px; color: var(--muted); }
 
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
     .search-wrap {
       position: relative;
@@ -411,7 +520,7 @@
       background: var(--surface);
       color: var(--text-soft);
       font-size: 12.2px;
-      font-weight: 800;
+      font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.14s ease;
@@ -424,11 +533,12 @@
       color: var(--bg);
     }
 
-    /* ==================== APP CARDS GRID ==================== */
+    /* ==================== 3D INTERACTIVE APP CARDS ==================== */
     .apps-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap: 16px;
+      perspective: 1100px;
     }
     .app-card {
       background: var(--surface);
@@ -439,15 +549,32 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
       position: relative;
       overflow: hidden;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.22s ease;
     }
-    .app-card:hover {
-      transform: translateY(-3px);
+    .app-card.tilting {
+      z-index: 6;
       border-color: var(--card-accent, var(--brand));
-      box-shadow: var(--shadow-hover);
+      box-shadow: var(--shadow-3d);
+      transition: transform 0.08s ease-out, box-shadow 0.2s ease, border-color 0.2s ease;
     }
+    .card-glare {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.24), transparent 62%);
+      z-index: 2;
+    }
+    html[data-theme="dark"] .card-glare {
+      background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.11), transparent 62%);
+    }
+    .app-card.tilting .card-glare { opacity: 1; }
+
     .card-accent-bar {
       position: absolute;
       top: 0;
@@ -455,7 +582,7 @@
       right: 0;
       height: 4px;
       background: var(--card-accent, var(--brand));
-      opacity: 0.9;
+      opacity: 0.92;
     }
     .card-top {
       display: flex;
@@ -463,6 +590,7 @@
       justify-content: space-between;
       gap: 10px;
       margin-top: 2px;
+      transform: translateZ(18px);
     }
     .card-icon {
       width: 48px;
@@ -472,13 +600,13 @@
       place-items: center;
       color: #ffffff;
       background: var(--card-accent, var(--brand));
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
       flex-shrink: 0;
     }
     .card-badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; }
     .badge {
       font-size: 9.8px;
-      font-weight: 900;
+      font-weight: 800;
       letter-spacing: 0.4px;
       text-transform: uppercase;
       padding: 3px 8px;
@@ -490,14 +618,14 @@
     .badge.upd { background: var(--brand-soft); color: var(--brand); border-color: var(--brand-border); }
     .badge.cat { background: var(--surface-2); color: var(--muted); border-color: var(--line); }
 
-    .app-card h3 { font-size: 18px; font-weight: 900; letter-spacing: -0.3px; line-height: 1.2; }
+    .app-card h3 { font-size: 18.5px; font-weight: 800; letter-spacing: -0.35px; line-height: 1.2; }
     .app-card .tagline { font-size: 12.2px; font-weight: 700; color: var(--card-accent, var(--brand)); margin-top: 2px; }
-    .app-card p.desc { font-size: 13.3px; color: var(--text-soft); line-height: 1.5; }
+    .app-card p.desc { font-size: 13.2px; color: var(--text-soft); line-height: 1.52; }
 
     .feat-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
     .feat-chip {
       font-family: var(--mono);
-      font-size: 10.5px;
+      font-size: 10.4px;
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 7px;
@@ -512,6 +640,8 @@
       gap: 8px;
       padding-top: 10px;
       border-top: 1px dashed var(--line);
+      position: relative;
+      z-index: 3;
     }
     .open-btn {
       flex: 1;
@@ -524,10 +654,10 @@
       background: var(--card-accent, var(--brand));
       color: #ffffff;
       font-size: 13px;
-      font-weight: 800;
-      transition: filter 0.14s ease;
+      font-weight: 700;
+      transition: filter 0.14s ease, transform 0.14s ease;
     }
-    .open-btn:hover { filter: brightness(1.08); }
+    .open-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
     .copy-btn {
       width: 40px;
       height: 40px;
@@ -553,12 +683,12 @@
     }
     .empty-state strong { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
 
-    /* ==================== 3-STEP & TRUST SECTIONS ==================== */
+    /* ==================== 3-STEP, PRO TIPS & TRUST SECTIONS ==================== */
     .steps-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 12px;
-      margin-bottom: 26px;
+      margin-bottom: 28px;
     }
     .step-card {
       background: var(--surface);
@@ -569,7 +699,9 @@
       display: flex;
       gap: 13px;
       align-items: flex-start;
+      transition: transform 0.18s ease, border-color 0.18s ease;
     }
+    .step-card:hover { transform: translateY(-2px); border-color: var(--brand-border); }
     .step-num {
       width: 34px;
       height: 34px;
@@ -578,8 +710,8 @@
       color: var(--brand);
       border: 1px solid var(--brand-border);
       font-family: var(--mono);
-      font-size: 14px;
-      font-weight: 900;
+      font-size: 13.5px;
+      font-weight: 700;
       display: grid;
       place-items: center;
       flex-shrink: 0;
@@ -596,7 +728,7 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 18px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .info-list {
       display: grid;
@@ -613,7 +745,7 @@
       border: 1px solid var(--line);
     }
     .info-point .ico { color: var(--brand); margin-top: 2px; }
-    .info-point strong { display: block; font-size: 13.5px; font-weight: 800; }
+    .info-point strong { display: block; font-size: 13.5px; font-weight: 700; }
     .info-point small { display: block; font-size: 12px; color: var(--muted); margin-top: 1px; }
 
     .feedback-box {
@@ -632,7 +764,7 @@
       color: #99f6e4;
       font-weight: 700;
     }
-    .feedback-box h3 { font-size: 19px; font-weight: 900; line-height: 1.25; }
+    .feedback-box h3 { font-size: 19px; font-weight: 800; line-height: 1.25; }
     .feedback-box p { font-size: 13px; color: #e2e8f0; }
     .fb-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
     .btn-glass {
@@ -653,6 +785,63 @@
     .btn-white { background: #ffffff; color: #0f172a; border-color: #ffffff; }
     .btn-white:hover { background: #f1f5f9; }
 
+    /* ==================== PRO TIPS + DISCLAIMER & TERMS ==================== */
+    .trust-legal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+    .tl-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 20px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-xs);
+    }
+    .tl-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 11px;
+    }
+    .tl-pill {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .tl-pill.tips { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok-border); }
+    .tl-pill.legal { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid var(--warn-bd); }
+    .tl-card h3 { font-size: 16.5px; font-weight: 800; }
+    .tl-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 12.8px;
+      color: var(--text-soft);
+    }
+    .tl-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      padding: 8px 10px;
+      border-radius: 11px;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+    }
+    .tl-list li b { color: var(--text); }
+    .tl-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
     /* ==================== FOOTER ==================== */
     footer {
       border-top: 1px solid var(--line);
@@ -667,12 +856,12 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .foot-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 700; }
+    .foot-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-weight: 700; }
     .foot-links a:hover { color: var(--brand); }
     .code-tag {
       font-family: var(--mono);
       font-size: 11px;
-      padding: 2px 7px;
+      padding: 3px 8px;
       border-radius: 6px;
       background: var(--surface);
       border: 1px solid var(--line);
@@ -705,11 +894,12 @@
       .apps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .info-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .trust-legal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (min-width: 920px) {
       .hero { padding: 48px 0 28px; }
       .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 36px; }
-      .apps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .apps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
       .info-panel { grid-template-columns: 1.25fr 0.75fr; align-items: stretch; }
     }
     @media (max-width: 420px) {
@@ -786,7 +976,9 @@
 
           <h1>
             <span data-i18n="heroTitleA">Everyday apps built</span><br />
-            <span class="grad" data-i18n="heroTitleB">simple, clean &amp; fast.</span>
+            <span class="hero-typed-line">
+              <span class="grad" id="heroTyped">simple, clean &amp; fast.</span><span class="hero-cursor" aria-hidden="true"></span>
+            </span>
           </h1>
 
           <p class="lead" data-i18n="heroLead">
@@ -810,11 +1002,11 @@
           </div>
         </div>
 
-        <!-- Friendly Spotlight + Subtle Code Strip -->
+        <!-- Friendly Spotlight + Live Animated Code Terminal -->
         <aside class="hero-showcase" aria-label="Latest apps preview">
           <div class="mini-spotlight-head">
             <span data-i18n="spotHead">Latest Releases</span>
-            <span style="color:var(--ok);">&#9679; Live</span>
+            <span style="color:var(--ok);">&#9679; Live 2027</span>
           </div>
 
           <div class="mini-links">
@@ -855,16 +1047,14 @@
             </a>
           </div>
 
-          <div class="code-strip" aria-label="Technical summary">
+          <div class="code-strip" aria-label="Live terminal config">
+            <div class="code-laser" aria-hidden="true"></div>
             <div class="code-dots">
-              <span class="dots"><i style="background:#f87171;"></i><i style="background:#fbbf24;"></i><i style="background:#34d399;"></i></span>
+              <span class="dots"><i></i><i></i><i></i></span>
               <span>rebtoolbox.config.js</span>
+              <span class="code-status"><b></b>LIVE</span>
             </div>
-            <div><span class="c-kw">const</span> toolbox = {</div>
-            <div>&nbsp;&nbsp;liveApps: <span class="c-num">8</span>, loginRequired: <span class="c-fn">false</span>,</div>
-            <div>&nbsp;&nbsp;storage: <span class="c-str">"device-only (private)"</span>,</div>
-            <div>&nbsp;&nbsp;stack: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JS"</span>, <span class="c-str">"PWA"</span>]</div>
-            <div>};</div>
+            <div class="code-body" id="liveCodeBody"></div>
           </div>
         </aside>
       </div>
@@ -875,7 +1065,7 @@
       <div class="sec-head">
         <div>
           <h2 data-i18n="allAppsTitle">All Web Apps</h2>
-          <p data-i18n="allAppsSub">Choose what you need — every app opens directly without downloading heavy files.</p>
+          <p data-i18n="allAppsSub">Choose what you need — hover on PC for 3D preview, tap to launch directly.</p>
         </div>
         <span class="code-tag" id="showingCount">8 / 8 apps</span>
       </div>
@@ -897,7 +1087,7 @@
       <div id="appsGrid" class="apps-grid"></div>
     </section>
 
-    <!-- HOW IT WORKS (3 CLEAR STEPS) -->
+    <!-- HOW IT WORKS -->
     <section>
       <div class="sec-head">
         <div>
@@ -934,7 +1124,7 @@
     <!-- TRUST & FEEDBACK -->
     <section class="info-panel">
       <div>
-        <h2 style="font-size:20px;font-weight:900;margin-bottom:12px;" data-i18n="whyTitle">Built Clean &amp; Privacy-First</h2>
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:12px;" data-i18n="whyTitle">Built Clean &amp; Privacy-First</h2>
         <div class="info-list">
           <div class="info-point">
             <svg class="ico sm" viewBox="0 0 24 24"><use href="#i-shield"/></svg>
@@ -983,15 +1173,61 @@
       </div>
     </section>
 
+    <!-- PRO TIPS + DISCLAIMER & TERMS (TRUST BUILDER) -->
+    <section id="trust" class="trust-legal-grid" aria-label="Pro tips and disclaimer">
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-pill tips">Pro Tips</span>
+          <h3 data-i18n="tipsTitle">Smart Tips for Best Results</h3>
+        </div>
+        <ul class="tl-list">
+          <li>
+            <span class="tl-dot" style="background:#10b981;"></span>
+            <span data-i18n="tip1"><b>Use Like a Phone App:</b> Open any tool in Chrome, tap 3-dots &rarr; Add to Home Screen for 1-tap daily access.</span>
+          </li>
+          <li>
+            <span class="tl-dot" style="background:#38bdf8;"></span>
+            <span data-i18n="tip2"><b>Save Monthly Backups:</b> Since data stays locally on your phone, export PDF/PNG bills or JSON backup before clearing browser cache.</span>
+          </li>
+          <li>
+            <span class="tl-dot" style="background:#f97316;"></span>
+            <span data-i18n="tip3"><b>Crisp A4 Printing:</b> While printing bills or resumes, enable "Background graphics" in print settings for full color borders.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-pill legal">Disclaimer &amp; Terms</span>
+          <h3 data-i18n="legalTitle">Privacy, Disclaimer &amp; Fair Use</h3>
+        </div>
+        <ul class="tl-list">
+          <li>
+            <span class="tl-dot" style="background:#f59e0b;"></span>
+            <span data-i18n="leg1"><b>100% Client-Side Privacy:</b> We do not collect, track, or upload your personal entries, photos, or financial logs to any external server.</span>
+          </li>
+          <li>
+            <span class="tl-dot" style="background:#a855f7;"></span>
+            <span data-i18n="leg2"><b>Independent Utility Notice:</b> Exam &amp; form tools (like Sarkari Photo Resizer) are independent utilities and not affiliated with any government portal.</span>
+          </li>
+          <li>
+            <span class="tl-dot" style="background:#6366f1;"></span>
+            <span data-i18n="leg3"><b>Free Personal &amp; Shop Terms:</b> All 8 tools are provided "as-is" free of cost for personal, student, and small-business use. Always double-check final totals before official submission.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
   <footer>
     <div class="wrap foot-inner">
-      <div>&copy; 2026 <strong>Reb ToolBox</strong> &bull; Created by <strong>Sahil Ansari</strong> (RebWell Co.)</div>
+      <div>&copy; 2027 <strong>Reb ToolBox</strong> &bull; Created by <strong>Sahil Ansari</strong> (RebWell Co.)</div>
       <div class="foot-links">
+        <a href="#trust" data-i18n="footLegal">Privacy &amp; Terms</a>
         <a href="https://github.com/sahilansari-ui" target="_blank" rel="noopener">GitHub</a>
         <a href="https://t.me/rebtoolbox_in" target="_blank" rel="noopener">Telegram</a>
-        <span class="code-tag">&lt;/&gt; v2026.12</span>
+        <span class="code-tag">&lt;/&gt; v2027.1</span>
       </div>
     </div>
   </footer>
@@ -1141,12 +1377,17 @@
         }
       ];
 
+      const HERO_PHRASES = {
+        en: ["simple, clean & fast.", "for shops & daily bills.", "for exams & careers.", "100% private & free."],
+        hi: ["सीधे, साफ और तेज़।", "दुकान व घर के हिसाब के लिए।", "फॉर्म व करियर के लिए।", "100% फ्री और प्राइवेट।"],
+        hinglish: ["simple, clean aur fast.", "dukaan aur ghar ke hisaab ke liye.", "exam forms aur resume ke liye.", "100% free aur private."]
+      };
+
       const I18N = {
         en: {
           brandSub: "By Sahil Ansari • RebWell Co.",
           livePill: "8 Live Web Apps • 100% Free • No Login",
           heroTitleA: "Everyday apps built",
-          heroTitleB: "simple, clean & fast.",
           heroLead: "Track daily milk & water deliveries, design shop menus with custom artwork, manage staff attendance, track monthly budget, resize exam photos, or build biodata — right in your browser with zero login.",
           ctaExplore: "Explore All 8 Apps",
           ctaNew: "Try New: RateCard",
@@ -1159,7 +1400,7 @@
           spotHb: "Staff attendance & salary slip",
           spotRf: "Smart budget, voice add & khata",
           allAppsTitle: "All Web Apps",
-          allAppsSub: "Choose what you need — every app opens directly without downloading heavy files.",
+          allAppsSub: "Choose what you need — hover on PC for 3D preview, tap to launch directly.",
           searchPh: "Search milk, menu, budget, salary, photo, resume...",
           catAll: "All (8)",
           catDaily: "Daily & Money (3)",
@@ -1188,13 +1429,15 @@
           openApp: "Open App",
           catLabelDaily: "Daily & Money",
           catLabelDesign: "Design & Docs",
-          catLabelCareer: "Forms & Career"
+          catLabelCareer: "Forms & Career",
+          tipsTitle: "Smart Tips for Best Results",
+          legalTitle: "Privacy, Disclaimer & Fair Use",
+          footLegal: "Privacy & Terms"
         },
         hi: {
           brandSub: "साहिल अंसारी • RebWell Co.",
           livePill: "8 लाइव वेब ऐप्स • 100% फ्री • बिना लॉगिन",
           heroTitleA: "रोज़ के काम के ऐप्स —",
-          heroTitleB: "सीधे, साफ और तेज़।",
           heroLead: "दूध-पानी डिलीवरी हिसाब, दुकान मेनू पोस्टर, स्टाफ हाजिरी, बजट खाता, फॉर्म फोटो रीसाइज़ या बायोडाटा — सब सीधे ब्राउज़र में बिना लॉगिन के।",
           ctaExplore: "सभी 8 ऐप्स देखें",
           ctaNew: "नया: RateCard",
@@ -1236,13 +1479,15 @@
           openApp: "ऐप खोलें",
           catLabelDaily: "दुकान व हिसाब",
           catLabelDesign: "डिज़ाइन व नोट्स",
-          catLabelCareer: "फॉर्म व करियर"
+          catLabelCareer: "फॉर्म व करियर",
+          tipsTitle: "बेहतर इस्तेमाल के लिए स्मार्ट टिप्स",
+          legalTitle: "प्राइवेसी, डिस्क्लेमर और शर्तें",
+          footLegal: "प्राइवेसी व शर्तें"
         },
         hinglish: {
           brandSub: "By Sahil Ansari • RebWell Co.",
           livePill: "8 Live Web Apps • 100% Free • Bina Login",
           heroTitleA: "Roz ke kaam ke apps —",
-          heroTitleB: "simple, clean aur fast.",
           heroLead: "Doodh-paani delivery hisaab, shop menu poster, staff haajri, monthly budget khata, form photo resize ya biodata — sab seedha browser mein bina kisi login ke.",
           ctaExplore: "Saare 8 Apps Dekho",
           ctaNew: "New: RateCard",
@@ -1255,7 +1500,7 @@
           spotHb: "Staff haajri & salary slip",
           spotRf: "Smart budget, voice add & khata",
           allAppsTitle: "All Web Apps",
-          allAppsSub: "Jo kaam chahiye us par tap karo — bina bhari file download kiye turant khulta hai.",
+          allAppsSub: "Jo kaam chahiye us par tap karo — PC par hover karo 3D view ke liye.",
           searchPh: "Milk, menu, budget, salary, photo, resume search karo...",
           catAll: "All (8)",
           catDaily: "Daily & Money (3)",
@@ -1284,7 +1529,10 @@
           openApp: "Open App",
           catLabelDaily: "Daily & Money",
           catLabelDesign: "Design & Docs",
-          catLabelCareer: "Forms & Career"
+          catLabelCareer: "Forms & Career",
+          tipsTitle: "Best Use Ke Liye Pro Tips",
+          legalTitle: "Privacy, Disclaimer & Terms",
+          footLegal: "Privacy & Terms"
         }
       };
 
@@ -1331,6 +1579,148 @@
         return dict.catLabelCareer;
       }
 
+      /* ==================== 3D PC MOUSE TILT & ZOOM ==================== */
+      const supportsHover3D = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+      function bind3DCards() {
+        if (!supportsHover3D) return;
+        document.querySelectorAll(".app-card").forEach((card) => {
+          const glare = card.querySelector(".card-glare");
+          card.addEventListener("mousemove", (e) => {
+            const r = card.getBoundingClientRect();
+            const x = e.clientX - r.left;
+            const y = e.clientY - r.top;
+            const px = (x / r.width) - 0.5;
+            const py = (y / r.height) - 0.5;
+            const rotY = (px * 13).toFixed(2);
+            const rotX = (-py * 13).toFixed(2);
+            card.classList.add("tilting");
+            card.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg) scale3d(1.045, 1.045, 1.045)`;
+            if (glare) {
+              const gx = Math.round((x / r.width) * 100);
+              const gy = Math.round((y / r.height) * 100);
+              glare.style.background = `radial-gradient(circle at ${gx}% ${gy}%, rgba(255,255,255,0.22), transparent 60%)`;
+            }
+          });
+          card.addEventListener("mouseleave", () => {
+            card.classList.remove("tilting");
+            card.style.transform = "";
+          });
+        });
+      }
+
+      /* ==================== HERO HEADING TYPEWRITER ==================== */
+      let heroTimer = null;
+      let heroIdx = 0;
+      let heroChar = 0;
+      let heroDeleting = false;
+
+      function startHeroTyper() {
+        clearTimeout(heroTimer);
+        heroIdx = 0;
+        heroChar = 0;
+        heroDeleting = false;
+        stepHeroTyper();
+      }
+
+      function stepHeroTyper() {
+        const list = HERO_PHRASES[lang] || HERO_PHRASES.en;
+        const word = list[heroIdx % list.length];
+        const el = $("heroTyped");
+        if (!el) return;
+
+        if (!heroDeleting) {
+          heroChar++;
+          el.textContent = word.slice(0, heroChar);
+          if (heroChar >= word.length) {
+            heroDeleting = true;
+            heroTimer = setTimeout(stepHeroTyper, 1900);
+            return;
+          }
+          heroTimer = setTimeout(stepHeroTyper, 62);
+        } else {
+          heroChar--;
+          el.textContent = word.slice(0, heroChar);
+          if (heroChar <= 0) {
+            heroDeleting = false;
+            heroIdx = (heroIdx + 1) % list.length;
+            heroTimer = setTimeout(stepHeroTyper, 260);
+            return;
+          }
+          heroTimer = setTimeout(stepHeroTyper, 34);
+        }
+      }
+
+      /* ==================== LIVE ANIMATED CODE TERMINAL ==================== */
+      const CODE_SNIPPETS = [
+        [
+          'const toolbox = {',
+          '  maker: "Sahil Ansari",',
+          '  liveApps: 8, login: false,',
+          '  privacy: "100% device-only",',
+          '  edition: "RebWell 2027"',
+          '};'
+        ],
+        [
+          '// Instant browser utilities',
+          'const stack = {',
+          '  core: ["HTML", "CSS", "JS"],',
+          '  export: ["A4 PDF", "HD PNG"],',
+          '  cost: "₹0 Forever"',
+          '};'
+        ],
+        [
+          'const ecosystem = {',
+          '  daily: ["DailyDrop", "HaajriBook"],',
+          '  money: "RebWell Finance",',
+          '  design: "RateCard Studio",',
+          '  status: "SHIPPING_2027"',
+          '};'
+        ]
+      ];
+
+      function highlightCode(raw) {
+        return escHtml(raw)
+          .replace(/(\/\/[^\n]*)/g, '<span class="c-cm">$1</span>')
+          .replace(/\b(const|let|false|true)\b/g, '<span class="c-kw">$1</span>')
+          .replace(/(&quot;[^&]*?&quot;)/g, '<span class="c-str">$1</span>')
+          .replace(/\b(\d+)\b/g, '<span class="c-num">$1</span>');
+      }
+
+      let codeSnipIdx = 0;
+      let codeCharIdx = 0;
+      let codeErasing = false;
+
+      function tickLiveCode() {
+        const el = $("liveCodeBody");
+        if (!el) return;
+        const fullText = CODE_SNIPPETS[codeSnipIdx].join("\n");
+
+        if (!codeErasing) {
+          codeCharIdx += 2;
+          if (codeCharIdx > fullText.length) codeCharIdx = fullText.length;
+          el.innerHTML = highlightCode(fullText.slice(0, codeCharIdx)) + '<span class="term-cursor"></span>';
+          if (codeCharIdx >= fullText.length) {
+            codeErasing = true;
+            setTimeout(tickLiveCode, 2300);
+            return;
+          }
+          setTimeout(tickLiveCode, 34);
+        } else {
+          codeCharIdx -= 4;
+          if (codeCharIdx < 0) codeCharIdx = 0;
+          el.innerHTML = highlightCode(fullText.slice(0, codeCharIdx)) + '<span class="term-cursor"></span>';
+          if (codeCharIdx <= 0) {
+            codeErasing = false;
+            codeSnipIdx = (codeSnipIdx + 1) % CODE_SNIPPETS.length;
+            setTimeout(tickLiveCode, 320);
+            return;
+          }
+          setTimeout(tickLiveCode, 18);
+        }
+      }
+
+      /* ==================== RENDER APPS ==================== */
       function renderApps() {
         const dict = I18N[lang];
         const q = ($("searchInput").value || "").trim().toLowerCase();
@@ -1365,6 +1755,7 @@
 
           return `
             <article class="app-card" style="--card-accent:${a.accent};">
+              <div class="card-glare" aria-hidden="true"></div>
               <div class="card-accent-bar"></div>
               <div class="card-top">
                 <div class="card-icon">
@@ -1397,6 +1788,8 @@
             </article>
           `;
         }).join("");
+
+        bind3DCards();
       }
 
       function applyLang(nextLang) {
@@ -1410,13 +1803,14 @@
         $("langSelect").value = lang;
         try { localStorage.setItem("rebtoolbox_lang", lang); } catch (_) {}
         renderApps();
+        startHeroTyper();
       }
 
       function applyTheme(mode) {
         const m = mode === "dark" ? "dark" : "light";
         document.documentElement.setAttribute("data-theme", m);
         $("themeToggleBtn").innerHTML = `<svg class="ico sm" viewBox="0 0 24 24"><use href="${m === "dark" ? "#i-sun" : "#i-moon"}"/></svg>`;
-        $("metaThemeColor").setAttribute("content", m === "dark" ? "#0f1014" : "#3730a3");
+        $("metaThemeColor").setAttribute("content", m === "dark" ? "#0c0e14" : "#3730a3");
         try { localStorage.setItem("rebtoolbox_theme", m); } catch (_) {}
       }
 
@@ -1438,6 +1832,7 @@
         } catch (_) {}
         applyTheme(savedTheme);
         applyLang(savedLang);
+        tickLiveCode();
 
         $("langSelect").addEventListener("change", (e) => applyLang(e.target.value));
         $("themeToggleBtn").addEventListener("click", () => {
